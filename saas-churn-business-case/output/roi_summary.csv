@@ -1,0 +1,2 @@
+segment_size,segment_active_customers,segment_churn_rate,overall_churn_rate,program_cost,expected_retained,revenue_saved_12mo,net_benefit_12mo,roi_pct,payback_months,breakeven_success_rate_pct
+2689,1405,0.4775009297136482,0.2653698707936959,70250,421.5,277757.2799999999,207507.2799999999,295.3840284697508,3.035023960488093,7.587559901220232
